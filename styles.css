@@ -1,1 +1,157 @@
+* {
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
 
+html {
+    background-image: linear-gradient(#add8e6, #4682b4);
+    background-size: cover;
+    height: 100vh;
+}
+
+.navigation-bar {
+    margin-inline: auto;
+    margin-top: -8px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 50%;
+    background: #4682b4;
+    border-radius: 0 0 15px 15px;
+    border-width: 2px;
+    padding: 30px;
+}
+
+.navigation-bar a {
+    padding: 0 10px;
+    color: #fff;
+    font-size: 25px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.navigation-bar a:hover {
+    color: #000;
+    cursor: pointer;
+}
+
+.home-container {
+    margin-top: 50px;
+    justify-content: center;
+    align-content: center;
+}
+
+.home-container .container {
+    height: 50vh;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+}
+
+.container #heading {
+    text-align: center;
+    color: #fff;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.container #sub-heading {
+    margin-top: -100px;
+    text-align: center;
+    color: #fff;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+.container #description {
+    text-align: center;
+    color: #fff;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+.projects-container {
+    margin: auto;
+    width: 100vh;
+}
+
+.projects-container .project1 #project-heading {
+    margin-top: 100px;
+    text-align: center;
+    color: #fff;
+    font-weight: lighter;
+    font-size: 40px;
+}
+
+.projects-container .project1 #description-heading {
+    text-align: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: lighter;
+    font-size: 30px;
+}
+
+.projects-container .project1 #project-description {
+    text-align: center;
+    justify-content: center;
+    color: #cfe0e9;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+.projects-container .project1 #learn-heading {
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: lighter;
+    font-size: 30px;
+}
+
+.projects-container .project1 #learn-description {
+    text-align: center;
+    justify-content: center;
+    color: #cfe0e9;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+.projects-container .project2 #project-heading {
+    margin-top: 100px;
+    text-align: center;
+    color: #fff;
+    font-weight: lighter;
+    font-size: 40px;
+}
+
+.projects-container .project2 #description-heading {
+    text-align: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: lighter;
+    font-size: 30px;
+}
+
+.projects-container .project2 #project-description {
+    text-align: center;
+    justify-content: center;
+    color: #cfe0e9;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+.projects-container .project2 #learn-heading {
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: lighter;
+    font-size: 30px;
+}
+
+.projects-container .project2 #learn-description {
+    text-align: center;
+    justify-content: center;
+    color: #cfe0e9;
+    font-weight: lighter;
+    font-size: 20px;
+}
